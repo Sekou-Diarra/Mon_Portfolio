@@ -5,7 +5,7 @@ const NAV_HTML = `
       <img src="images/myself.png" alt="Sékou" class="avatar">
       <div>
         Sékou Diarra
-        <span class="brand-sub">BTS SIO · SLAM</span>
+        <span class="brand-sub">Étudiant ingénieur · 3iL</span>
       </div>
     </a>
     <button class="menu-toggle" id="menuToggle">☰</button>
@@ -28,7 +28,7 @@ const NAV_HTML = `
 const FOOTER_HTML = `
 <footer>
   <div class="footer-inner">
-    <span class="footer-copy">© 2025 Sékou Mahamadou Zan DIARRA</span>
+    <span class="footer-copy">© 2026 Sékou Mahamadou Zan DIARRA</span>
     <div class="footer-links">
       <a href="contact.html">Contact</a>
     </div>
